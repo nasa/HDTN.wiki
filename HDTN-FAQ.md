@@ -10,7 +10,7 @@ We are currently in the process of developing an API, but it is not yet finished
  
 ### 3. What is the status of encryption and security features / capabilities for HDTN?  
   
-Currently, we are using BPSEC for version 7 only. It is not yet finished, as we plan on continuing testing before adding it to the public GitHub.
+Currently, we are using BPSec for version 7 only. It is not yet finished, as we plan on continuing testing before adding it to the public GitHub.
   
 ### 4. How should users emulate/simulate delays in the HDTN data chain?  
   
@@ -18,7 +18,7 @@ With LTP, we have done testing with delays. Because we do not currently have a h
   
 ### 5. Are there features in HDTN to interface / talk to other DTN implementations (i.e. ION)?  
   
-We’ve done a lot of interoperability testing with both ION and DTME, and version 6 and version 7 are both compatible. We plan on doing additional testing with BPSEC for compatibility.  
+We’ve done a lot of interoperability testing with both ION and DTNME, and version 6 and version 7 are both compatible. We plan on doing additional testing with BPSec for compatibility.  
    
 ### 6. What role does the "final destination" field in an HDTN outduct play? It seems like HDTN can send bundles through an outduct even if that outduct doesn't specify the bundle's final destination.  
   
@@ -40,4 +40,5 @@ In our testing, we’ve kept the bundling applications separate from HDTN so tha
   
 Yes, we go into detail on every line of all JSON files in HDTN, as well as give the exact unit type.   
   
-   
+### 11. Will HDTN have a "stable release"? 
+Yes, very soon we will have a beta version of the stable release, followed by a formalized version.
