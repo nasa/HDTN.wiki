@@ -32,9 +32,9 @@ Right now, we do this through the HDTN configuration file. We are specifying the
   
 We have currently implemented support for multiple destinations.   
   
-### 9. Are BPsink/gen and alike applications able to run in the same IPN EID than the router (host) IPN EID? In the repo most provided test cases have such applications running in their own IPN EIDs.  
+### 9. Are BPSink/BPGen and alike applications able to run in the same IPN EID than the router (host) IPN EID? In the repo most provided test cases have such applications running in their own IPN EIDs.  
   
-In our testing, we’ve kept the bundling applications separate from HDTN so that there is no BPGEN built within HDTN. We make the bundling applications be there own node. If you would like to run the BPGEN and HDTN on the same node, you would be able to use a local host STCP connection.   
+In our testing, we’ve kept the bundling applications separate from HDTN so that there is no BPGen built within HDTN. We make the bundling applications be there own node. If you would like to run the BPGen and HDTN on the same node, you would be able to use a local host STCP connection.   
   
 ### 10. Will the user guide have more detail about the options for the JSON files?  
   
