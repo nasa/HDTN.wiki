@@ -1,4 +1,4 @@
-## HDTN FAQ - Updated 2/3/2023  
+## HDTN FAQ - Updated 5/16/2023  
 ### 1. What is the interface for managing contacts (using either CGR or multigraph)? How do clients operate this? 
    
 Right now, we have a file with a contact plan in JSON format. Eventually, we would like the web interface to display and update contacts.  
@@ -41,4 +41,17 @@ In our testing, we’ve kept the bundling applications separate from HDTN so tha
 Yes, we go into detail on every line of all JSON files in HDTN, as well as give the exact unit type.   
   
 ### 11. Will HDTN have a "stable release"? 
-Yes, very soon we will have a beta version of the stable release, followed by a formalized version.
+
+Yes, HDTN has released a stable V1.0.0 version. See the V1.0.0 tag [V1.0.0](https://github.com/nasa/HDTN/releases/tag/v1.0.0).
+
+### 12. How should I cite the HDTN GitHub?
+An example BibTex entry would be:<br />
+<pre>
+@misc{HDTN,
+    url =       {https://github.com/nasa/HDTN},<br />
+    author =    {NASA Glenn Research Center},<br />
+    title =     {{High-Rate Delay Tolerant Network}},<br />
+ }
+</pre>
+
+
