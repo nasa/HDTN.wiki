@@ -42,7 +42,7 @@ Yes, we go into detail on every line of all JSON files in HDTN, as well as give 
   
 ### 11. Will HDTN have a "stable release"? 
 
-Yes, HDTN has released a stable V1.0.0 version. See the V1.0.0 tag [V1.0.0](https://github.com/nasa/HDTN/releases/tag/v1.0.0).
+Yes, HDTN has released a stable V1.0.0 version. See the [V1.0.0](https://github.com/nasa/HDTN/releases/tag/v1.0.0) tag.
 
 ### 12. How should I cite the HDTN GitHub?
 An example BibTex entry would be:<br />
