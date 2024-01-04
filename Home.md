@@ -3,4 +3,4 @@ Welcome to the Wiki for the High-rate Delay Tolerant Networking (HDTN) project!
 - [HDTN Project Web Page](https://www1.grc.nasa.gov/space/scan/acs/tech-studies/dtn/)<br/>
 - [HDTN Implementation Features](https://github.com/nasa/HDTN/wiki/HDTN-Implementation-Features)<br/><br/>
 ## HDTN Software Architecture <br/>
-<img width="961" alt="ArchitectureJanuary2022" src="https://user-images.githubusercontent.com/10281854/217327870-6fcfdd71-40db-4e64-81c5-f4c8b19da985.png">
+![Architecture_10_2023](https://github.com/nasa/HDTN/assets/10281854/d8b1f06f-0654-4d4f-a6b0-42515d8c6a6c)
